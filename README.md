@@ -1,4 +1,4 @@
-<div align="center"> 
+<!-- <div align="center"> 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=500&color=4F8CC9&center=true&vCenter=true&width=700&lines=Writing+code+with+philosophical+depth;Designing+interfaces+that+respect+the+user;Breaking+systems+to+understand+them;Building+them+back,+stronger+and+simpler" alt="Typing Animation" />
 </div>
  
@@ -6,7 +6,7 @@
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=4F8CC9&center=true&vCenter=true&width=700&lines=Believer+in+simple+design+for+complex+ideas;Cryptography+as+poetry+in+code;Interfaces+should+whisper,+not+scream;Learning+as+a+daily+ritual" alt="Profile Quote" />
-</div>
+</div> -->
 
 ```c
 #include <stdio.h>
@@ -30,6 +30,7 @@ void current_ritual() {
     char* cryptography = "🔐 Poetry in code";
     char* mindset = "💭 Code with intention, build with purpose";
 }
+
 ```
 
 <div align="center">
